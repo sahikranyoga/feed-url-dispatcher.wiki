@@ -1,0 +1,6 @@
+
+Requirements:
+* Reads a file or data store to fetch the configuration to obtain URLs for RSS, Identified/Known web pages and generic root web page to be crawled.
+* Verify the URL index cache if these URLs have been read recently then do not process.
+* Verify that the domains of the these URLs are not present in robots.txt (to eliminate unwanted URLs)
+* Download the web pages into an object store such as S3
