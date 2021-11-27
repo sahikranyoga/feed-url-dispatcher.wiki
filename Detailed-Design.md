@@ -17,3 +17,4 @@ For example,
 ### Design
 * Decomposing the url dispatcher from the parser gives us the advantage of making them to scale independently and have multiple url dispatcher as a producer and parser as a consumer. 
 * Allowing the system to download the webpages without having them to process immediately respects the social politeness 
+![high level design steps](https://github.com/sahikranyoga/feed-url-dispatcher/blob/master/url-dispatcher-highlevel-design.png)
